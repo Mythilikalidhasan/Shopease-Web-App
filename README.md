@@ -140,8 +140,8 @@ Screenshots will be added once the main pages are complete.
 ## Author
 
 **<Your Name>**
-- GitHub: [<your-username>](<https://github.com/Mythilikalidhasan>)
-- LinkedIn: [<Your Name>](<www.linkedin.com/in/mythili-k-392843378>)
+- GitHub: [(<https://github.com/Mythilikalidhasan>)]
+- LinkedIn: [(<www.linkedin.com/in/mythili-k-392843378>)]
 
 ---
 
